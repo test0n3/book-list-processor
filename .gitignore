@@ -54,3 +54,12 @@ build-iPhoneSimulator/
 
 # Used by RuboCop. Remote config files pulled in from inherit_from directive.
 # .rubocop-https?--*
+
+
+# sources
+audiobooks_list.txt
+clean_audiobooks_list.txt
+books_list.txt
+clean_books_list.txt
+it_books_list.txt
+clean_it_books_list.txt

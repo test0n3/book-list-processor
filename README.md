@@ -36,4 +36,6 @@ stitch_job_application_tracker.zip
 vivaldi-stable-8.2.4133.91-1.x86_64.rpm
 ```
 
-The purpose is clean the **input textfile**, remove the extensions, remove duplicates, consider only files, no subdirectories.
+The purpose is to clean the **input text file** by removing file extensions and duplicate titles. Include subdirectories in the list because they may contain audiobook or video files for a book; do not filter directory entries out.
+
+copilot --resume=85838174-196f-49d9-81de-0aec7eef5cae

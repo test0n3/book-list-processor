@@ -1,0 +1,24 @@
+5.1 SEM Introduction to the RUP model
+[IT] 3scale - The API Owner's Manual - Best practices of successful API teams
+[IT] - 24 Patterns for Clean Code - Robert Beisert
+[IT] - 100+ Java Programs with Output Useful collection of Java Programs - Aniket Pataskar
+Visual Modeling with Rational Rose 2000 and UML
+Visual Modeling with Rational Rose 2002 and UML
+Wiley - Architecting Enterprise Solutions
+Wiley - Business Modeling With UML Business Patterns At Work
+Wiley - Designing Security Architecture Solutionsps
+Wiley - Modelling Complex Projects
+Wiley - Software Factories Assembling Applications with Patterns Models Frameworks and Tools
+Wiley - The Art of Software Architecture
+Wiley - Refactoring Software, Architectures, and Projects in Crisis
+[IT] GoRails - Ruby on Rails Crash Course Authentication and Authorization
+[IT] - Acceso a datos con el lenguaje SQL
+[IT] - Adventures in Web Animations
+[IT] Alfaomega - El Gran Libro de Programacion Avanzada con Android
+[IT] Alfaomega - Java 2
+[IT] - Android - Guía de Desarrollo de Aplicaciones para Smartphones y Tabletas (2a edición)
+[IT] - Android 4 - Principios del Desarrollo de Aplicaciones Java
+[IT] - AppDev - Android Development Using Eclipse
+[IT] - Arquitectura Java Sólida - Cecilio Álvarez Caules
+[IT] Aula Mentor - Desarrollo de aplicaciones para Android II
+writingeffectiveucs
