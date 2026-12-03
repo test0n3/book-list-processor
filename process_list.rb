@@ -22,22 +22,27 @@ def title_of(input_line)
 end
 
   # TODO pending tasks
-  # - remove quotes, but quotes are only available for files that include spaces
+  # - [x] remove quotes, but quotes are only available for files that include spaces
   # - punctuation removal, whitespace collapse 
+  # - [x] conditional can remove text similar to extension present in other parts of the string
 
 def remove_extension(input_line)
   normalize_input_line = clean_input(input_line).unicode_normalize(:nfkc)
   temp_extension = normalize_input_line.split('.').last
 
   if BOOKS_EXTENSIONS.include?(temp_extension.downcase)
-    normalize_input_line = normalize_input_line.gsub(".#{temp_extension}", "")
+    # normalize_input_line = normalize_input_line.gsub(".#{temp_extension}", "")
+    normalize_input_line = normalize_input_line.gsub(/\.#{Regexp.escape(temp_extension)}\z/, "")
   end
 
   normalize_input_line
 end
 
+file_to_read = ARGV[0]
+file_to_read = 'input.txt' if file_to_read.nil?
+
 # read input.txt
-input_file = File.readlines('input.txt', chomp: true)
+input_file = File.readlines(file_to_read, chomp: true)
 puts "input size: #{input_file.size}"
 
 # Print input.txt content
@@ -60,4 +65,4 @@ end
   # puts "#{line}"
 # end
 
-File.write('unique_input.txt', unique.join("\n") + "\n")
+File.write("unique_#{file_to_read}", unique.join("\n") + "\n")
